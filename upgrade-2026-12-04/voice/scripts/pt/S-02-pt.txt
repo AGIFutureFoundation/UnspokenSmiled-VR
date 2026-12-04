@@ -1,0 +1,11 @@
+# S-02 | PT | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (S-02) | Status: DRAFT translation pending human review — first draft, no prior PT version exists
+Bem-vindo ao S-02, limpeza, embalagem e carga do esterilizador, em simulação.
+Complete a higiene das mãos e o EPI na zona contaminada antes de tocar em qualquer instrumento.
+Receba o cassete e trate cada instrumento como contaminado.
+Limpe primeiro. Remova resíduos e contaminação orgânica antes de qualquer etapa de desinfecção ou esterilização.
+Embalar antes de limpar é um ramo de falha. Volte e termine a limpeza primeiro.
+Embale com os indicadores químicos internos e externos visíveis.
+Carregue o esterilizador seguindo as instruções do fabricante no cartão da cena.
+Mantenha o fluxo unidirecional da zona contaminada para a zona limpa, sem retroceder.
+Encerramento: confirme que a carga está pronta, os indicadores visíveis e a zona limpa protegida.
+Você pratica apenas fluxos de assistência. O diagnóstico e o tratamento cabem ao dentista supervisor.

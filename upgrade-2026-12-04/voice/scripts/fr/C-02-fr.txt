@@ -1,0 +1,10 @@
+# C-02 | FR | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (C-02) | Status: DRAFT translation pending human review — first draft, no prior FR version exists
+Bienvenue dans C-02, la dentisterie à quatre mains. Vous êtes l'assistant en simulation, aux côtés de l'opérateur.
+Repérez les zones au sol : opérateur, assistant, transfert et statique.
+Placez l'aspiration à haut volume et la pompe à salive, et gardez le champ sec en permanence.
+Transférez les instruments uniquement dans la zone de transfert. Passer au-dessus du visage du patient est une erreur notée.
+Passez chaque instrument en douceur et recevez l'instrument utilisé dans la même zone.
+Lors du tour d'anticipation, préparez l'instrument suivant selon l'ordre du plateau avant que le dentiste le demande.
+Gardez l'aspiration placée pour que la vue de l'opérateur reste libre pendant le travail.
+Clôture : dégagez la zone de transfert et confirmez que le champ est resté sec.
+Vous pratiquez uniquement l'assistance. Le diagnostic et le traitement relèvent du dentiste superviseur.

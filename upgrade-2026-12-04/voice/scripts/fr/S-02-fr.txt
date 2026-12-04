@@ -1,0 +1,11 @@
+# S-02 | FR | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (S-02) | Status: DRAFT translation pending human review — first draft, no prior FR version exists
+Bienvenue dans S-02, nettoyage, emballage et chargement du stérilisateur, en simulation.
+Terminez l'hygiène des mains et l'EPI dans la zone contaminée avant de toucher tout instrument.
+Recevez la cassette et considérez chaque instrument comme contaminé.
+Nettoyez d'abord. Retirez débris et contamination organique avant toute désinfection ou stérilisation.
+Emballer avant de nettoyer est une branche d'échec. Revenez et terminez d'abord le nettoyage.
+Emballez avec les indicateurs chimiques internes et externes visibles.
+Chargez le stérilisateur selon les instructions du fabricant sur la carte de la scène.
+Gardez le flux à sens unique de la zone contaminée vers la zone propre, sans retour en arrière.
+Clôture : confirmez que la charge est prête, les indicateurs visibles et la zone propre protégée.
+Vous pratiquez uniquement l'assistance. Le diagnostic et le traitement relèvent du dentiste superviseur.

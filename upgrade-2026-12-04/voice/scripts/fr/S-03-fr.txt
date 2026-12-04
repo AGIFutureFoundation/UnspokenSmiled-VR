@@ -1,0 +1,11 @@
+# S-03 | FR | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (S-03) | Status: DRAFT translation pending human review — first draft, no prior FR version exists
+Bienvenue dans S-03, la surveillance de la stérilisation. Vous contrôlez et consignez le cycle en cours, en simulation.
+Lisez les jauges mécaniques de temps, température et pression, et consignez ce que vous trouvez.
+Vérifiez les indicateurs chimiques dans et sur chaque paquet de la charge.
+Un paquet contient un échec introduit. Trouvez-le et retirez-le de l'usage. C'est un passage obligatoire.
+Effectuez le test biologique des spores : le flacon de Geobacillus, l'incubateur et la documentation.
+Le test des spores se fait au moins chaque semaine, pour toute charge avec dispositifs implantables, et après installation, réparation ou déplacement.
+En cas d'échec, n'utilisez pas les instruments tant qu'un test réussi ne confirme pas la performance. Escaladez comme indiqué.
+Consignez chaque étape au fur et à mesure, pour que le registre corresponde aux contrôles effectués.
+Clôture : confirmez que le paquet retiré reste hors d'usage et que le registre est complet.
+Vous pratiquez uniquement l'assistance. Le diagnostic et le traitement relèvent du dentiste superviseur.

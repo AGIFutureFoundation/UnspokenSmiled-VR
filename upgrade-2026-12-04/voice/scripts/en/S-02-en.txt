@@ -1,0 +1,11 @@
+# S-02 | EN | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (S-02) | Status: Source of truth
+Welcome to S-02, cleaning, packaging, and sterilizer loading, in simulation.
+Complete hand hygiene and PPE in the contaminated zone before touching any instruments.
+Receive the cassette, and treat every instrument as contaminated.
+Clean first. Remove debris and organic contamination before any disinfection or sterilization step.
+Packaging before cleaning is a fail branch. Return and finish cleaning first.
+Package with internal and external chemical indicators visible.
+Load the sterilizer following the manufacturer instructions on the in-scene card.
+Keep one-way flow from the contaminated zone to the clean zone, with no backtracking.
+Close by confirming the load is set, indicators are visible, and the clean zone stays protected.
+You practise assisting workflows only. Diagnosis and treatment stay with the supervising dentist.

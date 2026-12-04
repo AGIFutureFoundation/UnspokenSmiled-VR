@@ -1,0 +1,11 @@
+# S-02 | ES | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (S-02) | Status: DRAFT translation pending human review
+Bienvenido a S-02, limpieza, empaquetado y carga del esterilizador, en simulación.
+Completa la higiene de manos y el EPP en la zona contaminada antes de tocar cualquier instrumento.
+Recibe el casete y trata cada instrumento como contaminado.
+Limpia primero. Retira restos y contaminación orgánica antes de cualquier paso de desinfección o esterilización.
+Empaquetar antes de limpiar es una rama de fallo. Vuelve y termina primero la limpieza.
+Empaqueta con los indicadores químicos internos y externos visibles.
+Carga el esterilizador siguiendo las instrucciones del fabricante en la tarjeta de la escena.
+Mantén el flujo unidireccional de la zona contaminada a la zona limpia, sin retroceder.
+Cierre: confirma que la carga está lista, los indicadores son visibles y la zona limpia queda protegida.
+Solo practicas flujos de asistencia. El diagnóstico y el tratamiento corresponden al dentista supervisor.

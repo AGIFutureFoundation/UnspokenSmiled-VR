@@ -1,0 +1,11 @@
+# S-03 | PT | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (S-03) | Status: DRAFT translation pending human review — first draft, no prior PT version exists
+Bem-vindo ao S-03, monitoramento da esterilização. Você verifica e registra o ciclo atual em simulação.
+Leia os medidores mecânicos de tempo, temperatura e pressão, e registre o que encontrar.
+Verifique os indicadores químicos dentro e sobre cada pacote da carga.
+Um pacote contém uma falha inserida. Encontre-o e retire-o de uso. Esta é uma etapa obrigatória.
+Execute o teste biológico de esporos: o frasco de Geobacillus, a incubadora e a documentação.
+O teste de esporos é feito pelo menos semanalmente, em toda carga com dispositivos implantáveis e após instalação, reparo ou mudança de local.
+Em caso de falha, não use os instrumentos até que um teste aprovado confirme o desempenho. Escale conforme indicado.
+Registre cada etapa ao concluí-la, para que o registro corresponda ao que foi verificado.
+Encerramento: confirme que o pacote retirado permanece fora de uso e o registro está completo.
+Você pratica apenas fluxos de assistência. O diagnóstico e o tratamento cabem ao dentista supervisor.

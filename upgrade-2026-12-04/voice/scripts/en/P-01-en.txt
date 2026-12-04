@@ -1,0 +1,11 @@
+# P-01 | EN | Source: DEEP-TRAINING-P-01.md | Status: Source of truth
+Welcome to P-01, oral hygiene instruction. You demonstrate to a virtual child and caregiver in simulation.
+Complete hand hygiene and PPE before touching any prop. This entry gate must pass first.
+Choose the scenario card, the soft small-bristled brush, and the oversized tooth model.
+Hold the brush at about forty-five degrees to the gumline, with gentle short strokes. Tilt vertically inside the front teeth.
+For a child under six: a pea-sized amount, watch while brushing, and always spit it out rather than swallow.
+Brush two minutes, twice a day, over outer, inner, and chewing surfaces. Clean between the teeth once a day.
+For under two, say first: consult your doctor or dentist about fluoride toothpaste.
+Invite the caregiver to repeat the routine back, and correct any planted error plainly.
+Close: replace the brush every three to four months, or sooner if frayed.
+You practise education only. Diagnosis and treatment stay with the supervising dentist.

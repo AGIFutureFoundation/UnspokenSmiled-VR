@@ -1,0 +1,10 @@
+# C-02 | EN | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (C-02) | Status: Source of truth
+Welcome to C-02, four-handed dentistry. You are the assistant in simulation, beside the operator.
+Notice the floor zones: operator, assistant, transfer, and static.
+Position the high-volume evacuator and saliva ejector, and keep the field dry throughout.
+Transfer instruments only inside the transfer zone. Crossing over the patient's face is a scored error.
+Pass each instrument smoothly, and receive the used instrument back in the same zone.
+In the anticipation round, stage the next instrument from tray order before the dentist asks.
+Keep suction positioned so the operator's view stays clear as the work moves.
+Close by clearing the transfer zone and confirming the field stayed dry.
+You practise assisting workflows only. Diagnosis and treatment stay with the supervising dentist.

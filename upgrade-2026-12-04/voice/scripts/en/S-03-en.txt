@@ -1,0 +1,11 @@
+# S-03 | EN | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (S-03) | Status: Source of truth
+Welcome to S-03, sterilization monitoring. You check and log the current cycle in simulation.
+Read the mechanical gauges for time, temperature, and pressure, and log what you find.
+Check the chemical indicators in and on every package in the load.
+One package carries a planted failure. Find it and pull it from use. This is a hard gate.
+Run the biological spore test: the Geobacillus vial, the incubator, and the documentation.
+Spore testing runs at least weekly, for every load with implantable devices, and after installation, repair, or relocation.
+On a failed result, do not use the instruments until a passing test confirms performance. Escalate as shown.
+Record each step as you complete it, so the log matches what you checked.
+Close by confirming the pulled package stays out of use and the log is complete.
+You practise assisting workflows only. Diagnosis and treatment stay with the supervising dentist.

@@ -1,0 +1,10 @@
+# C-02 | ES | Source: SCENARIO-SCRIPTS-TRANCHE-1.md (C-02) | Status: DRAFT translation pending human review
+Bienvenido a C-02, odontología a cuatro manos. Eres el asistente en simulación, junto al operador.
+Observa las zonas del suelo: operador, asistente, transferencia y estática.
+Coloca el evacuador de alto volumen y el eyector de saliva, y mantén el campo seco en todo momento.
+Transfiere los instrumentos solo dentro de la zona de transferencia. Cruzar sobre la cara del paciente es un error puntuado.
+Pasa cada instrumento con suavidad y recibe el usado de vuelta en la misma zona.
+En la ronda de anticipación, prepara el siguiente instrumento según el orden de la bandeja antes de que el dentista lo pida.
+Mantén la succión colocada para que la vista del operador quede libre mientras avanza el trabajo.
+Cierre: despeja la zona de transferencia y confirma que el campo se mantuvo seco.
+Solo practicas flujos de asistencia. El diagnóstico y el tratamiento corresponden al dentista supervisor.
