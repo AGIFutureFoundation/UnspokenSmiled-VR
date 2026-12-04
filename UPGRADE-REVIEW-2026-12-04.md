@@ -125,6 +125,74 @@ Verified by source inspection of the app build and the staged Perilux site (2026
 
 **Fences for every pass:** no deploy/push/share; no sends or outreach; no purchases; no invented clinical guidance, partners, or numbers; demo labelling intact; personal data never collected or published; file tools for writes, read-back verification for every landing.
 
-## 9. Pass results
+## 9. Pass results (appended 2026-12-04, as each pass verified)
 
-_(Appended as each pass verifies. Empty at review time.)_
+### Pass 1 — Environments (artifact v66 → v68; v67 was an unsubmitted intermediate)
+Both 3D stages (clinic world + four rooms) now run a PBR pipeline: ACES tone mapping, sRGB output, procedural image-based lighting (PMREM, deferred past first paint, generated once and shared across stages, skipped on software renderers), PCF-soft shadows, adaptive quality (2× pixel ratio / 1024px shadow maps at load; 2.5× / 2048px on Ultra; software-renderer fallback). New dressing: procedural clinic-tile floors and ceilings, an operatory bay with articulated light (live spotlight), cabinetry and sink run, an instrument-by-instrument tray with macro camera view, and a fictional-patient chairside scene with clinician — driven by working Scene / Quality / Lighting controls and Room views. No content, scoring, or framing changes. Artifact remains **unshared**.
+- **Verification caveat (open):** the builder reports its latest audit "did not come back ok" — earlier audits hit DOMContentLoaded timeouts under software WebGL; all inline scripts pass `node --check`, and the accepted build was re-submitted unchanged. A real-device check (desktop GPU or Quest) is the settling test — staged for Mike (§10).
+
+### Pass 2 — Security + accessibility hardening (artifact v68 → v69, live, unshared)
+Fixes applied by the builder, source-verified in its report:
+- **D-01 FIXED:** Google Fonts eliminated — the exact latin + latin-ext woff2 files for the page's three families self-hosted under `assets/fonts/` (8 files, ~220 KB, valid wOF2) with `fonts.css` replicating the original @font-face blocks and the three OFL 1.1 licence texts fetched alongside. The page now makes **zero third-party requests**.
+- **TTS privacy:** all 6 speak functions (5 EN + 1 bilingual) patched to select a `localService` voice first, so spoken text is not sent to cloud TTS by default.
+- **D-10 FIXED (app):** the two `http://` CCDCR (colegiodentistas.org) links upgraded to https; post-fix grep: zero `href="http://"` remaining. (The standalone audit's D-10 evidence predates this fix — it audited the v66 build.)
+- **Accuracy:** four passages claiming Three.js "r160" corrected to **r186** per the vendored file's own revision string, with its bundled MIT licence block verified by the builder. *Recorded discrepancy:* the standalone audit of the on-disk `three.min.js` (865,452 B, SHA-256 `9ff3d7a0…`) found no licence banner and no version string in that file. Both observations stand as recorded; a provenance note for the vendored file is recommended either way.
+- **Accessibility:** contrast computed from the palette and raised to WCAG AA (old gold-on-tint ≈2.3:1, coral-on-panel ≈3.2:1 → new `--coral #cf4524` ≈4.6:1, ink shades ≈5:1); speech/text parity verified per module (every spoken line in the five audio-led modules renders on screen simultaneously); 3D stages receive `tabindex` + `aria-label` at runtime; `no-referrer` policy added.
+- **Verified clean (builder greps on v69):** zero fetch/XHR/WebSocket/beacon, zero storage-API calls, zero iframes, zero eval/Function/document.write, zero inline event handlers; 100% of `target=_blank` links carry `rel="noopener"`; 233 `innerHTML` assignments all fed by authored in-page data (the catalogue search value is used only as a filter string).
+- A public **#audit section** now closes the page, carrying the builder's defect register D-01–D-10.
+- **Verification caveat (open):** the builder attests the **network-egress screen did not run on the latest audit** — the zero-egress claim rests on source-level verification, not a live network capture.
+
+### Pass 3 — Training content
+- **D-05 FIXED:** `DEEP-TRAINING-P-01.md` modernised in place (10,629 → 12,140 B): 10 citation-only edits (R-13 → R-14 VERIFIED where R-14 covers; interdental point stays R-13 REPORTED; dated note + two-source rule recorded). No step, rubric, or trainee-facing line changed.
+- **Fleet QA executed (first time):** P4 on P-01 = **6/6 PASS**; P5 on P-02 = **5/5 PASS** (`content/QA-CHECKS-P01-P02.md`, 9,099 B).
+- **New deep docs:** `content/DEEP-TRAINING-S-02.md` (11,228 B), `content/DEEP-TRAINING-S-03.md` (11,048 B) — P-01/P-02 pattern, every step cited, unsourced items flagged in place.
+- **Coverage matrix** (`content/SOURCE-COVERAGE-MATRIX.md`, 11,230 B): S-01 writable now; S-04 writable with flags; C-02 writable at REPORTED grade only; P-03, P-04, C-01, C-03, C-04 not writable to full depth from the logs today.
+- **Printable guides:** `CURRICULUM-GUIDES-2026-12-04.md` (26,901 B) — exactly 12 module guides (grep-verified).
+- **22 clinician-review flags** recorded (CRF list in the matrix/QA files) — flagged, never filled.
+- Source-internal tension noted: Prevention track spec says "small circular strokes"; the research logs (R-13/R-14) say gentle short strokes. Deep docs follow the logs; the spec was outside this pass's edit scope.
+
+### Pass 4 — Voice + multilingual
+- `VOICE-TRAINING-PACK.md` (7,915 B): Perilux Guide go-live pack (agent `agent_3501m8zpytwwebbar4v3ebdxv3h3`, 8/8, unpublished; placement home + programme, bottom-right; draft host-page privacy line; gates = Mike's word + site push + dashboard embed code at go-live).
+- **D-06 FIXED as draft:** `voice/perilux-guide-KB-v2-DRAFT.md` (7,907 B) — KB reconciled to the Nov 11 site build; all v1 guardrails kept. NOT applied to the live agent (applying is part of go-live).
+- Embed snippet staged unapplied (`voice/EMBED-SNIPPET-DRAFT.html`, 800 B; verified absent from the site tree).
+- **20 narration scripts** (P-01/P-02/C-02/S-02/S-03 × EN/ES/FR/PT): counted totals EN 4,464 · ES 5,062 · FR 5,243 · PT 4,921 = **19,690 projected credits ≤ 20,000 ceiling** (310 headroom). All STAGED, none generated — **credits spent: 0**. ES/FR/PT are DRAFT translations pending human review; FR/PT are first drafts. Sarah ID `EXAVITQu4vr4xnSDxMaL` specified, with the unverified dashboard-ID note carried.
+
+### Pass 5 — Security audit (standalone) + tools inventory
+Files: `security/SECURITY-COMPLIANCE-AUDIT-2026-12-04.md` (21,838 B), `security/SITE-SECURITY-HEADERS.md` (8,381 B), `TOOLS-INVENTORY-2026-12-04.md` (8,810 B).
+- **App zero-collection posture CONFIRMED** by independent greps against the v66 build (hash `b0ca0b23…`): all network/storage/media/iframe patterns 0; the only automatic third-party load was Google Fonts (since fixed in v69, Pass 2). *Note:* Pass 1 landed mid-audit (file grew to 4,091,754 B, hash `ef09abb7…`); audit evidence is against v66, and Pass 2 then superseded that build — the audit's app-side line numbers must be re-checked against v69 before reuse.
+- **D-03 DETERMINED — and §4 of this review is CORRECTED:** the staged Perilux site is **not** script-free. Every one of the 11 pages carries 2 `<script>` elements (JSON-LD + a **live PostHog analytics snippet**: `posthog.init('phc_Afese…', {api_host:'https://us.i.posthog.com', autocapture:true, capture_pageview:true, session_recording:{maskAllInputs:true}})`, e.g. index.html:29–30). If pushed as-is it would stream pageviews, click autocapture, and session replay to PostHog US cloud — contradicting the site's collect-nothing posture. The site has never been served, so **zero data has flowed**. The key→project mapping is not determinable from source. Removal vs. keep-with-disclosure is **Mike's decision** (his standing PostHog-measurement directive vs. this site's posture); neither was applied. An exact removal spec + post-removal grep checks + pre-push checklist are staged in SITE-SECURITY-HEADERS.md.
+- **D-02 (site):** CSP/referrer metas staged in two variants (post-removal strict / keep-PostHog compatibility; inline `<style>` blocks require `style-src 'unsafe-inline'`). Not applied — a strict CSP would silently break the PostHog block and pre-empt the D-03 ruling. Verified post-staging: CSP metas 0/11, PostHog intact 11/11 — surfaces untouched, as intended. **D-02 (app):** referrer policy added in v69; a CSP meta for the app remains staged-only (single-file inline-script architecture makes a strict meta CSP self-defeating; the honest limitation is documented in SITE-SECURITY-HEADERS.md).
+- **New defects:** **D-09 (Low)** — every site page's `og:image` points to `assets/og-card.png`, which does not exist in the staged tree. **D-10 (Low)** — the app's two http:// links (fixed in v69, see Pass 2).
+- **D-04 PARTIAL:** in-app speech/text parity is now verified (Pass 2); the wiki voiceover MP3 still has no transcript in its folder; the Pass 4 narration scripts double as text transcripts for the five core modules.
+- **Inventory recommendations:** keep the artifact pipeline, local three.min.js, WebP set, TradePath IWSDK (read-only; pins verified from package.json), Perilux site tree, curriculum sources, and the unpublished Perilux Guide. Retire the 10,178,055 B standalone HTML snapshot as a representation of the current app, and treat `unspokensmiles-vr-push/` as an archive, not a working copy (its redirect index points at a file that isn't inside that folder).
+
+### Defect register — close-out
+| ID | State after this loop |
+|---|---|
+| D-01 Google Fonts | **FIXED** (v69, self-hosted OFL fonts) |
+| D-02 CSP / referrer | **PARTIAL** — app referrer added; app CSP + all site metas staged, site side blocked on D-03 ruling |
+| D-03 PostHog on staged site | **OPEN — Mike's decision** (removal spec staged; zero data has flowed) |
+| D-04 Transcripts | **PARTIAL** — in-app parity verified; wiki MP3 transcript still missing |
+| D-05 P-01 citations | **FIXED** |
+| D-06 Guide KB staleness | **FIXED as draft** (v2 staged; applying = go-live step) |
+| D-07 Pages demo drift | **OPEN** — docs pushed (below); refreshing the live demo bundle is Mike's push decision |
+| D-08 FR/PT absence | **PARTIAL** — scripts staged; in-app integration is a future build pass |
+| D-09 Site og-card.png missing | **OPEN (Low)** — asset to be created or the meta corrected before any site push |
+| D-10 http:// links | **FIXED** (v69) |
+
+### GitHub pushes (Mike's standing instruction, 2026-12-04 ~14:32 PT)
+Repo: `AGIFutureFoundation/UnspokenSmiled-VR`, branch `main` (head before this loop: `1e94da91…`). All pushes via the GitHub MCP snapshot route; sync records saved beside each source directory.
+- **Batch A** — commit `0fb90a9d536a81d7ae991e4c2ba0392cd0eb1dc0`: 29 files (this review, VOICE-TRAINING-PACK.md, CURRICULUM-GUIDES-2026-12-04.md, 4 content files, KB v2 draft, embed snippet, 20 narration scripts). Read-back verified — blob SHAs match local (spot checks: review `ec4d1c7b…`, guides `9ff4b5dd…`, FR script `b3ba388b…`).
+- **Batch B** — commit `6e1f83af218a97073f4c0ecb42a7c820337f536a`: `build/DEEP-TRAINING-P-01.md` (modernised). Read-back verified — blob SHA `cf3ce3cb…` == local.
+- **Batch C** — this §9 update + the audit, headers, and inventory files: pushed in the same close-out run; commit SHA recorded in the sync record beside the goal files folder.
+No secrets, credentials, or personal data in any batch.
+
+## 10. Decisions staged for Mike
+1. **Artifact v69:** share it, or keep Library-only. (Real-device rendering check first — Pass 1's audit caveat.)
+2. **D-03 PostHog ruling** for the staged Perilux site: remove the snippet (spec staged) or keep with disclosure. This gates the site CSP and any site push.
+3. **Perilux site push + Perilux Guide publish/embed** (KB v2 application + dashboard embed code are go-live steps).
+4. **GitHub Pages demo refresh** (D-07) — the live demo is still the Nov 11 build.
+5. **Sarah voice-ID listen** (~30 seconds: dashboard `gJU2icYQsdEmbGJ65Z8W` vs recordings' `EXAVITQu4vr4xnSDxMaL`) — gates narration generation.
+6. **Human review of the ES/FR/PT narration drafts** — gates non-English generation (19,690 projected credits staged under the 20,000 ceiling; 0 spent).
+7. **Clinician review** of the 22 CRFs — gates deep docs for P-03/P-04/C-01/C-03/C-04.
+8. **Walkthrough video recording** (script staged since Nov; production is Mike's step).
