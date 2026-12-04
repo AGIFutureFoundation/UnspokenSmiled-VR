@@ -170,14 +170,14 @@ Files: `security/SECURITY-COMPLIANCE-AUDIT-2026-12-04.md` (21,838 B), `security/
 | ID | State after this loop |
 |---|---|
 | D-01 Google Fonts | **FIXED** (v69, self-hosted OFL fonts) |
-| D-02 CSP / referrer | **PARTIAL** — app referrer added; app CSP + all site metas staged, site side blocked on D-03 ruling |
-| D-03 PostHog on staged site | **OPEN — Mike's decision** (removal spec staged; zero data has flowed) |
+| D-02 CSP / referrer | **Site side FIXED (2026-12-04)** — Variant B CSP + referrer metas applied to all 12 site pages after Mike's D-03 ruling (home + programme extended for the Guide embed); app referrer added in v69; app CSP remains staged (single-file limitation documented) |
+| D-03 PostHog on staged site | **RESOLVED BY MIKE'S RULING (2026-12-04)** — keep-with-estate-standard + disclosure: project 739392 mapping verified against POSTHOG-PROJECTS.md (key identical, no change needed), snippet config already estate-standard (autocapture + pageview + session recording with maskAllInputs), footer disclosure + new privacy.html on all 12 pages, UTM convention applied to all 120 onward estate links, billing limits untouched ($0 ×14) |
 | D-04 Transcripts | **PARTIAL** — in-app parity verified; wiki MP3 transcript still missing |
 | D-05 P-01 citations | **FIXED** |
 | D-06 Guide KB staleness | **FIXED as draft** (v2 staged; applying = go-live step) |
 | D-07 Pages demo drift | **OPEN** — docs pushed (below); refreshing the live demo bundle is Mike's push decision |
 | D-08 FR/PT absence | **PARTIAL** — scripts staged; in-app integration is a future build pass |
-| D-09 Site og-card.png missing | **OPEN (Low)** — asset to be created or the meta corrected before any site push |
+| D-09 Site og-card.png missing | **FIXED (2026-12-04)** — `assets/og-card.png` generated in-tree (1200×630, 30,885 B, brand design with demo framing line); all pages' og:image/twitter:image now resolve |
 | D-10 http:// links | **FIXED** (v69) |
 
 ### GitHub pushes (Mike's standing instruction, 2026-12-04 ~14:32 PT)
@@ -189,8 +189,8 @@ No secrets, credentials, or personal data in any batch.
 
 ## 10. Decisions staged for Mike
 1. **Artifact v69:** share it, or keep Library-only. (Real-device rendering check first — Pass 1's audit caveat.)
-2. **D-03 PostHog ruling** for the staged Perilux site: remove the snippet (spec staged) or keep with disclosure. This gates the site CSP and any site push.
-3. **Perilux site push + Perilux Guide publish/embed** (KB v2 application + dashboard embed code are go-live steps).
+2. **D-03 PostHog ruling** — **RULED + IMPLEMENTED (2026-12-04):** Mike ruled "set up or optimize this page and process to work within the network we have and the tools" (~15:30 PT) — keep PostHog at the estate standard with disclosure; implemented in the staged tree the same day (see the close-out table above) and pushed live on his follow-on order "fire both when done and verify" (~15:35 PT).
+3. **Perilux site push + Perilux Guide embed** — the Guide embed (estate-standard unpkg ConvAI script + agent `agent_3501m8zpytwwebbar4v3ebdxv3h3` + host-page voice-guide privacy line) is applied in the staged tree on home + programme pages, and Mike authorised the push ("fire both when done and verify", 2026-12-04 ~15:35 PT). **The push itself is BLOCKED on divergence, found 2026-12-04 during the push checks: the live `perilux-pro` repo head (`be8709b3…`, "Add Sentry browser monitoring loader", 2026-11-23) carries content the local staged tree does not have — a Sentry loader script on the pages, a partners/sponsors band, and later copy. Pushing the local tree would revert that live content and the Variant B CSP would break the Sentry loader (js.sentry-cdn.com not allowed). The D-03 changes must be merged onto the current remote files (with the CSP extended for Sentry) in a dedicated merge pass, then pushed and live-verified. Also remaining: publishing the ConvAI agent itself is a separate ElevenLabs dashboard action — the agent stays UNPUBLISHED, so the widget will not answer until that dashboard publish happens; KB v2 application is part of that same dashboard sitting.**
 4. **GitHub Pages demo refresh** (D-07) — the live demo is still the Nov 11 build.
 5. **Sarah voice-ID listen** (~30 seconds: dashboard `gJU2icYQsdEmbGJ65Z8W` vs recordings' `EXAVITQu4vr4xnSDxMaL`) — gates narration generation.
 6. **Human review of the ES/FR/PT narration drafts** — gates non-English generation (19,690 projected credits staged under the 20,000 ceiling; 0 spent).
